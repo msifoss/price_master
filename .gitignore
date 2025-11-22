@@ -1,0 +1,46 @@
+# Environment variables and sensitive data
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Client data directories
+Batches/
+client_data/
+chats/
+staples/
+
+# Logs
+logs/
+*.log
+
+# Backup directories
+pybackup/
+snapshot/
+backup/
+
+# Generated files
+*.pdf
+*.csv
+*.txt
+!requirements.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+nul
